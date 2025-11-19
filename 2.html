@@ -4,14 +4,18 @@
     <meta charset="UTF-8">
     <title>Egyszerű Hello World</title>
     <script>
-      function printHelloWorld() {
-        document.getElementById("hello_world_container").textContent = "Sziasztok 10.e!";
+      function toggle() {
+	    if (document.getElementById("hello_world_container").textContent === "") {
+          document.getElementById("hello_world_container").textContent = "Sziasztok 10.e!";
+		} else {
+		  document.getElementById("hello_world_container").textContent = "";
+		}
       }
     </script>
   </head>
   <body>
     <div>
-      <button onclick="printHelloWorld()">Hello World kiírása</button>
+      <button onclick="toggle()">szöveg ki-be kapcsolása</button>
     </div>
     <h1>"Hello World!" szöveg ide kerül a JavaScript által:</h1>
     <div id="hello_world_container"></div>
